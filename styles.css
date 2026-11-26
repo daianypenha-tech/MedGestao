@@ -1,0 +1,789 @@
+/* Estilos personalizados para o MedGestão - Tema Dark Slate Sofisticado + Modo Claro */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+/* =====================================================
+   VARIÁVEIS DE TEMA - MODO ESCURO (padrão)
+   ===================================================== */
+:root {
+  --bg-main: #0d1527;
+  --bg-surface: #131d35;
+  --bg-card: #17223b;
+  --bg-input: #0d1527;
+  --bg-input-focus: #0f1930;
+  --border-color: #2b395b;
+  --border-soft: #223050;
+  --border-input: #253556;
+  --text-main: #e2e8f0;
+  --text-white: #ffffff;
+  --text-muted: #94a3b8;
+  --text-label: #cbd5e1;
+  --primary: #38bdf8;
+  --primary-hover: #0284c7;
+  --header-bg: rgba(19, 29, 53, 0.95);
+  --card-hover-shadow: 0 12px 28px -10px rgba(15, 23, 42, 0.6), 0 0 15px rgba(59, 130, 246, 0.12);
+  --scrollbar-track: #0d1527;
+  --scrollbar-thumb: #2b395b;
+  --scrollbar-thumb-hover: #3e507b;
+  --modal-backdrop: rgba(11, 19, 41, 0.75);
+  --modal-bg: #131d35;
+  --toast-bg: #17223b;
+  --select-bg: #17223b;
+  --select-color: #f1f5f9;
+}
+
+/* =====================================================
+   VARIÁVEIS DE TEMA - MODO CLARO
+   ===================================================== */
+html.light {
+  --bg-main: #f1f5f9;
+  --bg-surface: #ffffff;
+  --bg-card: #ffffff;
+  --bg-input: #f8fafc;
+  --bg-input-focus: #ffffff;
+  --border-color: #cbd5e1;
+  --border-soft: #e2e8f0;
+  --border-input: #d1d5db;
+  --text-main: #1e293b;
+  --text-white: #0f172a;
+  --text-muted: #64748b;
+  --text-label: #374151;
+  --primary: #0284c7;
+  --primary-hover: #0369a1;
+  --header-bg: rgba(255, 255, 255, 0.95);
+  --card-hover-shadow: 0 12px 28px -10px rgba(0, 0, 0, 0.12), 0 0 15px rgba(59, 130, 246, 0.08);
+  --scrollbar-track: #f1f5f9;
+  --scrollbar-thumb: #cbd5e1;
+  --scrollbar-thumb-hover: #94a3b8;
+  --modal-backdrop: rgba(15, 23, 42, 0.5);
+  --modal-bg: #ffffff;
+  --toast-bg: #1e293b;
+  --select-bg: #ffffff;
+  --select-color: #1e293b;
+}
+
+/* =====================================================
+   ESTILOS BASE
+   ===================================================== */
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* =====================================================
+   CABEÇALHO (HEADER) - MODO CLARO
+   ===================================================== */
+html.light header {
+  background-color: var(--header-bg) !important;
+  border-color: var(--border-soft) !important;
+}
+
+html.light header h1 {
+  color: #0f172a !important;
+}
+
+html.light header p {
+  color: var(--text-muted) !important;
+}
+
+/* =====================================================
+   BOTÕES DO CABEÇALHO - MODO CLARO
+   ===================================================== */
+html.light .btn-header {
+  background-color: #ffffff !important;
+  border-color: #d1d5db !important;
+  color: #374151 !important;
+}
+
+html.light .btn-header:hover {
+  background-color: #f9fafb !important;
+  border-color: #0284c7 !important;
+}
+
+/* =====================================================
+   CARDS / SUPERFÍCIES - MODO CLARO
+   ===================================================== */
+html.light .med-card,
+html.light [class*="bg-[#17223b]"],
+html.light [class*="bg-[#131d35]"],
+html.light [class*="bg-[#1c2846]"],
+html.light [class*="bg-[#0d1527]"] {
+  background-color: var(--bg-card) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-main) !important;
+}
+
+/* =====================================================
+   TEXTOS GERAIS - MODO CLARO
+   ===================================================== */
+html.light .text-white,
+html.light [class*="text-white"] {
+  color: #0f172a !important;
+}
+
+html.light .text-slate-100,
+html.light .text-slate-200,
+html.light .text-slate-300 {
+  color: #1e293b !important;
+}
+
+html.light .text-slate-400 {
+  color: #64748b !important;
+}
+
+html.light .text-slate-500 {
+  color: #94a3b8 !important;
+}
+
+/* =====================================================
+   INPUTS E SELECTS - MODO CLARO
+   ===================================================== */
+html.light input,
+html.light textarea,
+html.light select {
+  background-color: var(--bg-input) !important;
+  border-color: var(--border-input) !important;
+  color: #1e293b !important;
+}
+
+html.light input:focus,
+html.light textarea:focus,
+html.light select:focus {
+  background-color: var(--bg-input-focus) !important;
+}
+
+html.light input::placeholder,
+html.light textarea::placeholder {
+  color: #9ca3af !important;
+}
+
+/* =====================================================
+   MODAIS - MODO CLARO
+   ===================================================== */
+html.light .modal-content {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+}
+
+html.light .modal-backdrop {
+  background-color: var(--modal-backdrop) !important;
+}
+
+/* Separadores de borda dentro dos modais */
+html.light [class*="border-[#223050]"],
+html.light [class*="border-[#2b395b]"],
+html.light [class*="border-[#253556]"] {
+  border-color: #e2e8f0 !important;
+}
+
+/* =====================================================
+   BARRA DE PESQUISA E FILTROS - MODO CLARO
+   ===================================================== */
+html.light .tab-status-inativo {
+  background-color: #f1f5f9 !important;
+  color: #374151 !important;
+  border-color: #d1d5db !important;
+}
+
+html.light .tab-status-inativo:hover {
+  background-color: #e2e8f0 !important;
+}
+
+/* =====================================================
+   TOAST - MODO CLARO
+   ===================================================== */
+html.light #toast {
+  background-color: #1e293b !important;
+  color: #ffffff !important;
+  border-color: #334155 !important;
+}
+
+/* =====================================================
+   CARDS DOS MEDICAMENTOS NO MODO CLARO
+   ===================================================== */
+html.light .med-card {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08) !important;
+}
+
+html.light .med-card:hover {
+  border-color: #93c5fd !important;
+  box-shadow: var(--card-hover-shadow) !important;
+}
+
+/* Estado vazio - modo claro */
+html.light #empty-state {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+}
+
+/* Fundo de dashboard cards urgente/atenção/seguro - modo claro */
+html.light [class*="bg-red-950"],
+html.light [class*="bg-amber-950"],
+html.light [class*="bg-emerald-950"],
+html.light [class*="bg-purple-950"],
+html.light [class*="bg-sky-950"] {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+}
+
+/* Ícones dos metric cards - modo claro */
+html.light [class*="bg-red-900"],
+html.light [class*="bg-amber-900"],
+html.light [class*="bg-emerald-900"],
+html.light [class*="bg-purple-900"],
+html.light [class*="bg-slate-800"] {
+  background-color: #f1f5f9 !important;
+}
+
+/* Select option no modo claro */
+html.light select option {
+  background-color: #ffffff !important;
+  color: #1e293b !important;
+}
+
+/* Menu de backup dropdown - modo claro */
+html.light .group:hover .group-hover\:block {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+}
+
+html.light .group:hover .group-hover\:block button,
+html.light .group:hover .group-hover\:block label {
+  color: #374151 !important;
+}
+
+html.light .group:hover .group-hover\:block button:hover,
+html.light .group:hover .group-hover\:block label:hover {
+  background-color: #f9fafb !important;
+}
+
+/* =====================================================
+   CARDS COM FUNDO BRANCO NO MODO ESCURO
+   Os cards são gerados com bg-white e text-slate-900 pelo JS,
+   então precisamos sobrescrever no modo escuro (padrão).
+   ===================================================== */
+
+/* Card principal de medicamento */
+html:not(.light) .med-card {
+  background-color: #17223b !important;
+  border-color: #2b395b !important;
+  color: #e2e8f0 !important;
+}
+
+/* Fundo branco nos elementos internos dos cards */
+html:not(.light) .med-card .bg-white,
+html:not(.light) .med-card [class*="bg-white"],
+html:not(.light) .bg-white {
+  background-color: #17223b !important;
+  color: #e2e8f0 !important;
+}
+
+/* Textos escuros dentro dos cards (modo escuro) */
+html:not(.light) .med-card .text-slate-900,
+html:not(.light) .med-card .text-slate-800,
+html:not(.light) .med-card .text-slate-700 {
+  color: #e2e8f0 !important;
+}
+
+html:not(.light) .med-card .text-slate-600,
+html:not(.light) .med-card .text-slate-500 {
+  color: #94a3b8 !important;
+}
+
+/* Fundo slate/cinza dentro dos cards (modo escuro) */
+html:not(.light) .med-card [class*="bg-slate-50"],
+html:not(.light) .med-card [class*="bg-slate-100"] {
+  background-color: #0d1527 !important;
+  color: #cbd5e1 !important;
+  border-color: #2b395b !important;
+}
+
+/* Fundo sky dentro dos cards (Para que serve) */
+html:not(.light) .med-card [class*="bg-gradient-to-r"],
+html:not(.light) .med-card [class*="bg-sky-50"],
+html:not(.light) .med-card [class*="bg-blue-50"] {
+  background: linear-gradient(to right, rgba(14, 165, 233, 0.12), rgba(59, 130, 246, 0.08)) !important;
+  border-color: rgba(56, 189, 248, 0.2) !important;
+}
+
+html:not(.light) .med-card .text-sky-900,
+html:not(.light) .med-card .text-sky-700 {
+  color: #38bdf8 !important;
+}
+
+/* Barra de progresso de fundo */
+html:not(.light) .med-card .bg-slate-200 {
+  background-color: #2b395b !important;
+}
+
+/* Separadores/bordas */
+html:not(.light) .med-card [class*="border-slate-100"],
+html:not(.light) .med-card [class*="border-slate-200"] {
+  border-color: #2b395b !important;
+}
+
+/* Botões de ação dentro dos cards (modo escuro) */
+html:not(.light) .med-card [class*="bg-sky-50"] {
+  background-color: rgba(14, 165, 233, 0.12) !important;
+  color: #38bdf8 !important;
+}
+
+html:not(.light) .med-card [class*="bg-emerald-50"] {
+  background-color: rgba(16, 185, 129, 0.12) !important;
+  color: #34d399 !important;
+}
+
+html:not(.light) .med-card [class*="bg-red-50"] {
+  background-color: rgba(239, 68, 68, 0.12) !important;
+  color: #f87171 !important;
+}
+
+/* Badge de categoria sky */
+html:not(.light) .med-card [class*="text-sky-700"][class*="bg-sky-50"] {
+  background-color: rgba(14, 165, 233, 0.15) !important;
+  color: #7dd3fc !important;
+}
+
+/* Badge dosagem */
+html:not(.light) .med-card [class*="text-slate-500"][class*="bg-slate-100"] {
+  background-color: #1c2846 !important;
+  color: #94a3b8 !important;
+}
+
+/* Lista Simplificada - container e header */
+html:not(.light) #medicamentos-container .bg-white {
+  background-color: #17223b !important;
+  border-color: #2b395b !important;
+  color: #e2e8f0 !important;
+}
+
+html:not(.light) #medicamentos-container .text-slate-900 {
+  color: #f1f5f9 !important;
+}
+
+html:not(.light) #medicamentos-container .text-slate-700,
+html:not(.light) #medicamentos-container .text-slate-800 {
+  color: #cbd5e1 !important;
+}
+
+html:not(.light) #medicamentos-container .text-slate-600,
+html:not(.light) #medicamentos-container .text-slate-500 {
+  color: #94a3b8 !important;
+}
+
+html:not(.light) #medicamentos-container [class*="bg-slate-50"],
+html:not(.light) #medicamentos-container [class*="bg-slate-100"] {
+  background-color: #0d1527 !important;
+  border-color: #2b395b !important;
+  color: #cbd5e1 !important;
+}
+
+html:not(.light) #medicamentos-container [class*="border-slate-100"],
+html:not(.light) #medicamentos-container [class*="border-slate-200"],
+html:not(.light) #medicamentos-container [class*="border-slate-300"] {
+  border-color: #2b395b !important;
+}
+
+html:not(.light) #medicamentos-container [class*="text-sky-700"] {
+  color: #38bdf8 !important;
+}
+
+html:not(.light) #medicamentos-container [class*="text-sky-900"] {
+  color: #7dd3fc !important;
+}
+
+html:not(.light) #medicamentos-container [class*="bg-sky-50"] {
+  background-color: rgba(14, 165, 233, 0.12) !important;
+}
+
+html:not(.light) #medicamentos-container [class*="bg-emerald-50"] {
+  background-color: rgba(16, 185, 129, 0.1) !important;
+}
+
+html:not(.light) #medicamentos-container [class*="bg-red-50"] {
+  background-color: rgba(239, 68, 68, 0.1) !important;
+}
+
+html:not(.light) #medicamentos-container [class*="bg-amber-50"] {
+  background-color: rgba(245, 158, 11, 0.1) !important;
+}
+
+/* Hover na lista simplificada (escuro) */
+html:not(.light) #medicamentos-container .hover\:border-slate-300:hover {
+  border-color: #3b82f6 !important;
+}
+
+html:not(.light) #medicamentos-container [class*="hover:bg-slate-100"]:hover {
+  background-color: #1e2d4e !important;
+}
+
+html:not(.light) #medicamentos-container [class*="hover:bg-sky-100"]:hover {
+  background-color: rgba(14, 165, 233, 0.2) !important;
+}
+
+html:not(.light) #medicamentos-container [class*="hover:bg-emerald-100"]:hover {
+  background-color: rgba(16, 185, 129, 0.2) !important;
+}
+
+html:not(.light) #medicamentos-container [class*="hover:bg-red-50"]:hover {
+  background-color: rgba(239, 68, 68, 0.15) !important;
+}
+
+/* Alertas de validade dentro dos cards (modo escuro) */
+html:not(.light) .med-card [class*="bg-red-50"][class*="text-red-600"],
+html:not(.light) #medicamentos-container [class*="bg-red-50"][class*="text-red-600"] {
+  background-color: rgba(239, 68, 68, 0.12) !important;
+  color: #fca5a5 !important;
+}
+
+html:not(.light) .med-card [class*="bg-amber-50"][class*="text-amber-700"],
+html:not(.light) #medicamentos-container [class*="bg-amber-50"][class*="text-amber-700"] {
+  background-color: rgba(245, 158, 11, 0.12) !important;
+  color: #fcd34d !important;
+}
+
+/* Botão imprimir na lista simplificada (modo escuro) */
+html:not(.light) #medicamentos-container [class*="bg-slate-50"][class*="text-slate-700"] {
+  background-color: #1c2846 !important;
+  color: #cbd5e1 !important;
+  border-color: #2b395b !important;
+}
+
+/* =====================================================
+   ALTERNÂNCIA MODO ESCURO (padrão - sem a classe light)
+   ===================================================== */
+
+/* Transições suaves */
+.transition-smooth {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Transição do tema */
+*,
+*::before,
+*::after {
+  transition: background-color 0.25s ease, border-color 0.25s ease, color 0.15s ease;
+}
+
+/* Card Hover com brilho sutil */
+.med-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  background-color: #17223b;
+}
+
+.med-card:hover {
+  transform: translateY(-2px);
+  border-color: #3b82f6;
+  box-shadow: var(--card-hover-shadow);
+}
+
+/* =====================================================
+   BARRA LATERAL DE NAVEGAÇÃO
+   ===================================================== */
+
+/* Container da barra: oculta no celular/tablet (abre como gaveta com .mostrar)
+   e sempre visível em telas grandes (desktop) */
+#sidebar-lateral {
+  display: none;
+  flex-direction: column;
+  width: 15rem;
+  flex-shrink: 0;
+  background-color: #131d35;
+  border-right: 1px solid #223050;
+  overflow-y: auto;
+  z-index: 45;
+}
+
+/* Estado aberto (celular/tablet): gaveta fixa sobre o conteúdo */
+#sidebar-lateral.mostrar {
+  display: flex;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  box-shadow: 10px 0 40px rgba(0, 0, 0, 0.5);
+}
+
+@media (min-width: 1024px) {
+  #sidebar-lateral,
+  #sidebar-lateral.mostrar {
+    display: flex;
+    position: sticky;
+    top: 72px;
+    left: auto;
+    align-self: flex-start;
+    max-height: calc(100vh - 72px);
+    box-shadow: none;
+  }
+}
+
+/* Item de menu da barra lateral */
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  background-color: transparent;
+  color: #cbd5e1;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.sidebar-item:hover {
+  background-color: #1e2d4e;
+  border-color: #2b395b;
+  color: #f1f5f9;
+}
+
+/* Item ativo (aba do Dashboard aberta) */
+.sidebar-item-ativo,
+.sidebar-item-ativo:hover {
+  background-color: #1e2d4e;
+  border-color: #38bdf8;
+  color: #ffffff;
+}
+
+html.light .sidebar-item-ativo,
+html.light .sidebar-item-ativo:hover {
+  background-color: #e0f2fe;
+  border-color: #38bdf8;
+  color: #0c4a6e;
+}
+
+/* Botões exclusivos de admin recebem a classe "hidden" pelo auth.js:
+   esta regra garante que a barra lateral respeite isso */
+#sidebar-lateral .sidebar-item.hidden {
+  display: none;
+}
+
+/* Subitem do submenu Backup */
+.sidebar-subitem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 7px 10px;
+  border-radius: 9px;
+  background-color: transparent;
+  color: #94a3b8;
+  font-size: 12px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.sidebar-subitem:hover {
+  background-color: #1e2d4e;
+  color: #e2e8f0;
+}
+
+#menu-backup:not(.hidden) {
+  display: flex;
+}
+
+/* Item principal (Adicionar Remédio) */
+.sidebar-item-primario {
+  background-color: #0284c7;
+  border-color: #0284c7;
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow: 0 6px 18px rgba(2, 132, 199, 0.3);
+}
+
+.sidebar-item-primario:hover {
+  background-color: #0ea5e9;
+  border-color: #0ea5e9;
+  color: #ffffff;
+}
+
+/* Tema claro */
+html.light #sidebar-lateral {
+  background-color: #ffffff;
+  border-right-color: #e5e7eb;
+}
+
+html.light .sidebar-item {
+  color: #374151;
+}
+
+html.light .sidebar-item:hover {
+  background-color: #f1f5f9;
+  border-color: #d1d5db;
+  color: #0f172a;
+}
+
+html.light .sidebar-subitem {
+  color: #4b5563;
+}
+
+html.light .sidebar-subitem:hover {
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+
+/* =====================================================
+   STATUS PULSING DOT
+   ===================================================== */
+.pulse-danger {
+  animation: pulse-danger-anim 2s infinite;
+}
+
+@keyframes pulse-danger-anim {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.8);
+  }
+
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 6px rgba(239, 68, 68, 0);
+  }
+
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0);
+  }
+}
+
+.pulse-warning {
+  animation: pulse-warning-anim 2s infinite;
+}
+
+@keyframes pulse-warning-anim {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.8);
+  }
+
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 6px rgba(245, 158, 11, 0);
+  }
+
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(245, 158, 11, 0);
+  }
+}
+
+/* =====================================================
+   CUSTOM SCROLLBAR
+   ===================================================== */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}
+
+/* =====================================================
+   MODAL
+   ===================================================== */
+.modal-backdrop {
+  backdrop-filter: blur(8px);
+  background-color: var(--modal-backdrop);
+  animation: fadeIn 0.15s ease-out;
+}
+
+.modal-content {
+  animation: slideUp 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  background-color: #17223b;
+  border: 1px solid #2b395b;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* =====================================================
+   SELECT OPTION
+   ===================================================== */
+select option {
+  background-color: var(--select-bg);
+  color: var(--select-color);
+}
+
+/* =====================================================
+   ESTILOS DE IMPRESSÃO
+   ===================================================== */
+@media print {
+  body {
+    background-color: white !important;
+    color: black !important;
+    font-size: 11pt !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .modal-backdrop {
+    position: static !important;
+    background: none !important;
+    padding: 0 !important;
+  }
+
+  .modal-content {
+    box-shadow: none !important;
+    border: none !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    padding: 0 !important;
+    background-color: white !important;
+    color: black !important;
+  }
+
+  .med-card,
+  .bg-white,
+  div {
+    background-color: white !important;
+    color: black !important;
+    box-shadow: none !important;
+    border-color: #cbd5e1 !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
