@@ -30,7 +30,7 @@ const SUPABASE_CONFIG = {
 
 const DataStore = {
   // Modo atual: 'local' (padrão) ou 'supabase' (quando configurado)
-  mode: (SUPABASE_CONFIG.url && SUPABASE_CONFIG.anonKey) ? 'supabase' : 'local',
+  mode: 'local', // TODO: ativar 'supabase' quando os métodos forem implementados
 
   medicamentos: {
     ler() {
